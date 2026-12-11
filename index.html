@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research at Binghamton SSIE, 1969–2026</title>
+<meta name="description" content="How the research of Binghamton University's School of Systems Science and Industrial Engineering grew, on a map of 188,897 papers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Caveat:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="story.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="map"></canvas>
+  <svg id="ann"></svg>
+  <div id="year"></div>
+  <div id="loading">Loading 188,897 papers…</div>
+</div>
+
+<main id="steps">
+  <section class="step" data-t="0 7">
+    <div class="card">
+      <h1>Research at Binghamton SSIE, 1969–2026</h1>
+      <p class="muted">188,897 papers by the 61 faculty members of the School of Systems Science and
+        Industrial Engineering and by their co-authors, on one map.</p>
+      <p class="hint">Scroll down ↓</p>
+    </div>
+  </section>
+
+  <section class="step" data-t="7 15">
+    <div class="card">
+      <h2>Each dot is a paper.</h2>
+      <p>A language model read the title and abstract of every paper and turned it into a list of
+        numbers (a Doc2LoRA embedding). Papers on similar topics get similar numbers, so they sit
+        close together on the map.</p>
+    </div>
+  </section>
+
+  <section class="step" data-t="15 21">
+    <div class="card">
+      <h2><b>Black</b>: papers by SSIE faculty.</h2>
+      <p>3,987 of the dots were written by SSIE faculty. The grey dots are papers by their
+        co-authors: they show the fields around the school.</p>
+    </div>
+  </section>
+
+  <section class="step tall" data-t="21 36">
+    <div class="card">
+      <h2>1969 to 1995</h2>
+      <p>As you scroll, papers appear year by year. <span class="hot">Red</span> marks faculty papers
+        from the last three years.</p>
+      <p>Until the mid-1990s, most of the work is in <b>systems science</b> (fuzzy sets, uncertainty)
+        and <b>industrial engineering</b>.</p>
+    </div>
+  </section>
+
+  <section class="step tall" data-t="36 50">
+    <div class="card">
+      <h2>1995 to 2008</h2>
+      <p><b>Electronics packaging</b> grows: how electronic parts are assembled, and how they are
+        kept cool.</p>
+    </div>
+  </section>
+
+  <section class="step tall" data-t="50 69">
+    <div class="card">
+      <h2>2008 to 2026</h2>
+      <p>The school spreads into new fields: <b>energy and batteries</b>, <b>printed
+        electronics</b>, <b>healthcare</b> and <b>machine learning</b>.</p>
+    </div>
+  </section>
+
+  <section class="step tall" data-t="69 80">
+    <div class="card">
+      <h2>Where the work moved</h2>
+      <p><span class="cool">Blue</span>: faculty papers before 2000.<br>
+        <span class="hot">Red</span>: faculty papers since 2015.</p>
+      <p>The early work sits together on the left. The recent work covers most of the map.</p>
+    </div>
+  </section>
+
+  <section class="step" data-t="80 83">
+    <div class="card">
+      <h2>Eight Distinguished faculty</h2>
+      <p>Next, the papers of eight faculty members with a Distinguished title. Each person's
+        papers are coloured by year, from their first paper on the map to their latest.</p>
+      <div class="bar"><span>first</span><i></i><span>latest</span></div>
+    </div>
+  </section>
+
+  <div id="people"></div>
+
+  <section class="step end" data-t="139 150">
+    <div class="card">
+      <h2>Explore the map yourself.</h2>
+      <p>Search for a person or a topic, ask the map questions, and compare two sets of papers.
+        It runs in your browser, with the language model on your own computer
+        (it needs WebGPU, for example in Chrome).</p>
+      <p><a class="button" id="open" href="#" target="_blank" rel="noopener">Open the SSIE map →</a></p>
+      <p class="small muted">Papers: OpenAlex (snapshot of March 2026). Faculty: the SSIE web pages,
+        2012–2026. Map: Doc2LoRA embeddings from the LFM3-1.7B language model, laid out with UMAP.
+        Papers without an abstract are placed by their title.</p>
+    </div>
+  </section>
+</main>
+
+<script src="story.js"></script>
+</body>
+</html>
